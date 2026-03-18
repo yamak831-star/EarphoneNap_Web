@@ -5,57 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EarphoneNap</title>
   <meta name="description" content="EarphoneNap 公式サイト">
-
-  <!-- 日本語優先で英語にフォールバック -->
-  <script>
-    (function () {
-      var lang = navigator.language || navigator.userLanguage;
-
-      if (lang && lang.toLowerCase().startsWith("ja")) {
-        window.location.replace("ja/");
-      } else {
-        window.location.replace("en/");
-      }
-    })();
-  </script>
-
+  <link rel="stylesheet" href="assets/css/style.css">
   <style>
+    /* ランディングページ専用レイアウト */
     body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    .lang-center {
+      flex: 1;
       display: flex;
       align-items: center;
       justify-content: center;
-      height: 100vh;
-      background: #f7f8fb;
-      color: #1f2937;
-      text-align: center;
+      padding: 2rem 1rem;
     }
-    .box {
-      background: #fff;
-      padding: 32px;
+    .lang-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
       border-radius: 16px;
-      border: 1px solid #e5e7eb;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+      text-align: center;
+      width: 100%;
+      max-width: 400px;
     }
-    a {
-      display: inline-block;
-      margin: 8px;
-      padding: 10px 16px;
-      background: #2563eb;
-      color: #fff;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
+    .lang-card h1 {
+      font-size: 1.75rem;
+      margin-bottom: 0.5rem;
+    }
+    .lang-card p {
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+    }
+    .lang-buttons {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center;
     }
   </style>
 </head>
 <body>
-  <div class="box">
-    <h1>EarphoneNap</h1>
-    <p>Select language / 言語を選択してください</p>
-    <div>
-      <a href="ja/">日本語</a>
-      <a href="en/">English</a>
+  <div class="lang-center">
+    <div class="lang-card">
+      <h1>EarphoneNap</h1>
+      <p>Select language / 言語を選択してください</p>
+      <div class="lang-buttons">
+        <a class="button" href="ja/">日本語</a>
+        <a class="button" href="en/">English</a>
+      </div>
     </div>
   </div>
 </body>
