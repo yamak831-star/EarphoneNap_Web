@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EarphoneNap</title>
+  <meta name="description" content="EarphoneNap 公式サイト">
+
+  <!-- 日本語優先で英語にフォールバック -->
+  <script>
+    (function () {
+      var lang = navigator.language || navigator.userLanguage;
+
+      if (lang && lang.toLowerCase().startsWith("ja")) {
+        window.location.replace("ja/");
+      } else {
+        window.location.replace("en/");
+      }
+    })();
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #f7f8fb;
+      color: #1f2937;
+      text-align: center;
+    }
+    .box {
+      background: #fff;
+      padding: 32px;
+      border-radius: 16px;
+      border: 1px solid #e5e7eb;
+    }
+    a {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 16px;
+      background: #2563eb;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>EarphoneNap</h1>
+    <p>Select language / 言語を選択してください</p>
+    <div>
+      <a href="ja/">日本語</a>
+      <a href="en/">English</a>
+    </div>
+  </div>
+</body>
+</html>
